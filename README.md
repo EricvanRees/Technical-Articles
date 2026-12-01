@@ -170,7 +170,7 @@ Description: A technology company that designs high-resolution 360-degree camera
 ### National Fisherman
 Description: The leading U.S. publication for the commercial fishing industry, covering news and resources for fishermen, boatbuilders, and maritime professionals.
 - [Enhancing commercial fishing: Waterjet Propulsion Systems](https://www.nationalfisherman.com/boats-gear/how-marine-jet-powers-waterjet-propulsion-systems-enable-commercial-fishing-operators)
-- [Mitsubishi Engines built for harsh conditions](https://www.nationalfisherman.com/boats-gearmitsubishi-engines-built-for-harsh-conditions)
+- [Mitsubishi Engines built for harsh conditions](https://www.nationalfisherman.com/boats-gear/mitsubishi-engines-built-for-harsh-conditions)
 - [How ZF Marine's propulsion systems power the commercial fishing industry](https://www.nationalfisherman.com/boats-gear/how-zf-marine-s-propulsion-systems-power-the-commercial-fishing-industry)
 - [How R.W. Fernstrum's Keel Coolers Powers Commercial Fishing Vessels](https://www.nationalfisherman.com/boats-gear/how-r-w-fernstrum-s-keel-coolers-powers-commercial-fishing-vessels)
 - [How do commercial fishermen benefit from Imtra's commitment to customer feedback?](https://www.nationalfisherman.com/national-international/how-do-commercial-fishermen-benefit-from-imtra-s-commitment-to-customer-feedback)
