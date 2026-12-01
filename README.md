@@ -152,7 +152,7 @@ Description: "A leading digital media platform and resource for professionals in
 - [Scandinavian Harbor Surveying with YellowScan's Topo-bathymetric Lidar System](https://www.geoweeknews.com/news/scandinavian-harbor-surveying-with-yellowscan-s-topo-bathymetric-lidar-system)
 
 ### LinkedIn articles and posts
-Personal content on AI, tech, and more.
+Description: Personal content on AI, tech, and more.
 - [Learn to Build the Agents That Will Write Tomorrow’s Prompts](https://www.linkedin.com/pulse/most-people-have-idea-what-ai-let-alone-whats-coming-plea-van-rees-drmxf/)
 - [Geting Started with Technical Writing? Read This First](https://www.linkedin.com/pulse/do-you-want-get-started-technical-writing-read-first-eric-van-rees-ir9ie/)
 - [Understanding Model Context Protocol (MCP) Servers](https://www.linkedin.com/pulse/understanding-model-context-protocol-mcp-servers-eric-van-rees-i4aje/)
