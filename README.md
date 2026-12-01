@@ -151,6 +151,21 @@ Description: "A leading digital media platform and resource for professionals in
 - [The Growing Partnership between Esri and Autodesk](https://www.geoweeknews.com/news/the-growing-partnership-between-esri-and-autodesk)
 - [Scandinavian Harbor Surveying with YellowScan's Topo-bathymetric Lidar System](https://www.geoweeknews.com/news/scandinavian-harbor-surveying-with-yellowscan-s-topo-bathymetric-lidar-system)
 
+### LinkedIn articles and posts
+Personal content on AI, tech, and more.
+- [Learn to Build the Agents That Will Write Tomorrow’s Prompts](https://www.linkedin.com/pulse/most-people-have-idea-what-ai-let-alone-whats-coming-plea-van-rees-drmxf/)
+- [Geting Started with Technical Writing? Read This First](https://www.linkedin.com/pulse/do-you-want-get-started-technical-writing-read-first-eric-van-rees-ir9ie/)
+- [Understanding Model Context Protocol (MCP) Servers](https://www.linkedin.com/pulse/understanding-model-context-protocol-mcp-servers-eric-van-rees-i4aje/)
+- [Understanding LLMs, Workflows and AI Agents](https://www.linkedin.com/pulse/understanding-llms-ai-agents-eric-van-rees-pdr4e/)
+- [Understanding Geographic Embeddings and How to Use Them](https://www.linkedin.com/pulse/understanding-geographic-embeddings-how-use-them-eric-van-rees-tk2af/)
+- [Five Books Worth Rereading (and What They Teach Writers)](https://www.linkedin.com/pulse/books-worth-rereading-eric-van-rees-jdfff/)
+- [The most surprising things I learned from interviewing CEOs](https://www.linkedin.com/pulse/most-surprising-things-i-learned-from-interviewing-ceos-eric-van-rees-fcjqf/)
+- [How GIS has changed over the years: 10 lessons from attending the Esri UC](https://www.linkedin.com/pulse/how-gis-has-changed-over-years-10-lessons-from-esri-uc-eric-van-rees-g7h4e/)
+- [What I've learned after attending the Esri UC ten times](https://www.linkedin.com/pulse/what-ive-learned-after-attending-esri-uc-ten-times-eric-van-rees-rrcte/)
+- [What Programming Can Teach Writers](https://www.linkedin.com/pulse/what-programming-can-teach-writers-eric-van-rees-ugrce/)
+- [What Interviewing Surveyors Has Taught Me About Great Storytelling](https://www.linkedin.com/pulse/what-interviewing-surveyors-has-taught-me-great-eric-van-rees-wugye/)
+- [Lessons from Writing about Surveying](https://www.linkedin.com/pulse/lessons-from-writing-surveying-eric-van-rees-jaore/)
+
 ### Locate Press
 Description: A publisher of books, e-books, and educational resources for the open-source GIS and mapping community.
 - [How to Succeed as a GIS Rebel - A Journey To Open Source GIS](https://blog.locatepress.com/book-review-how-to-succeed-as-a-gis-rebel/)
